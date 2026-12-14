@@ -9,7 +9,7 @@
   <title>Ujjwal Singh Rao (BrighterTiger) - Data Scientist & Machine Learning Engineer</title>
   <meta name="title" content="Ujjwal Singh Rao (BrighterTiger) - Data Scientist & Machine Learning Engineer">
   <meta name="description" content="Ujjwal Singh Rao, known online as BrighterTiger, is a Kaggle Competitions Master and Data Scientist from India specializing in machine learning, deep learning, NLP, computer vision, and LLM agents. Top finishes include #3 in Jigsaw Toxic Comment Classification and #6 in SIIM-ISIC Melanoma Detection.">
-  <meta name="keywords" content="Ujjwal Singh Rao, brightertiger, data scientist, machine learning engineer, Kaggle Master, deep learning, artificial intelligence, NLP, natural language processing, computer vision, LLM agents, BERT, RoBERTa, U-Net, Google ADK, Python developer, India, toxic comment classification, melanoma detection, fraud detection, entity extraction, lane detection, pygarble">
+  <meta name="keywords" content="Ujjwal Singh Rao, brightertiger, data scientist, machine learning engineer, Kaggle Master, deep learning, artificial intelligence, NLP, natural language processing, computer vision, LLM agents, BERT, RoBERTa, U-Net, Google ADK, Python developer, India, toxic comment classification, melanoma detection, fraud detection, entity extraction, lane detection, pygarble, repostal, thereabouts, address parser, geocoding">
   <meta name="author" content="Ujjwal Singh Rao">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#ffffff">
@@ -184,6 +184,24 @@
       {
         "@type": "SoftwareSourceCode",
         "position": 2,
+        "name": "repostal",
+        "description": "Address parser: text in, labelled address parts out, running on CPU with ONNX Runtime",
+        "url": "https://github.com/brightertiger/repostal",
+        "programmingLanguage": "Python",
+        "author": {"@id": "https://brightertiger.xyz/#person"}
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "position": 3,
+        "name": "thereabouts",
+        "description": "Offline geographic context from a shared Rust core",
+        "url": "https://github.com/brightertiger/thereabouts",
+        "programmingLanguage": "Rust",
+        "author": {"@id": "https://brightertiger.xyz/#person"}
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "position": 4,
         "name": "google-adk-demo",
         "description": "LLM Agents Demo using Google ADK",
         "url": "https://github.com/brightertiger/google-adk-demo",
@@ -192,7 +210,7 @@
       },
       {
         "@type": "SoftwareSourceCode",
-        "position": 3,
+        "position": 5,
         "name": "lane-detection",
         "description": "Lane Detection using U-Net architecture",
         "url": "https://github.com/brightertiger/lane-detection",
@@ -240,7 +258,9 @@
       <p class="who">Ujjwal Singh Rao · data scientist · Kaggle Competitions Master</p>
       <p class="bio">
         I build ML systems for a living and open-source Python tools for fun — currently
-        <a href="https://github.com/brightertiger/pygarble">pygarble</a>.
+        <a href="https://github.com/brightertiger/pygarble">pygarble</a>,
+        <a href="https://github.com/brightertiger/repostal">repostal</a> and
+        <a href="https://github.com/brightertiger/thereabouts">thereabouts</a>.
         This page tracks everything I ship: packages, projects, competitions, and writing.
       </p>
 
@@ -251,7 +271,7 @@
     <section class="section">
       <div class="section-head">
         <h2 class="section-title">Packages</h2>
-        <span class="section-note">1 on PyPI</span>
+        <span class="section-note">3 on PyPI</span>
       </div>
 
       <div class="packages">
@@ -261,7 +281,25 @@
           <div class="package-install">pip install pygarble</div>
           <p class="package-desc">Screens text for gibberish, secrets, PII and profanity — 32 gibberish strategies, no runtime dependencies, benchmarked in a preprint.</p>
           <div class="package-links">
-            <a href="https://pypi.org/project/pygarble/" target="_blank" rel="noopener noreferrer">PyPI</a><a href="https://brightertiger.github.io/pygarble/" target="_blank" rel="noopener noreferrer">docs</a><a href="https://doi.org/10.5281/zenodo.23312785" target="_blank" rel="noopener noreferrer">preprint</a>
+            <a href="https://pypi.org/project/pygarble/" target="_blank" rel="noopener noreferrer">PyPI</a><a href="https://brightertiger.github.io/pygarble/" target="_blank" rel="noopener noreferrer">docs</a><a href="https://doi.org/10.5281/zenodo.23312785" target="_blank" rel="noopener noreferrer">preprint</a><a href="https://huggingface.co/brightertiger/pygarble-minilm" target="_blank" rel="noopener noreferrer">model</a>
+          </div>
+        </article>
+
+        <article class="package">
+          <h3 class="package-name"><a href="https://github.com/brightertiger/repostal" target="_blank" rel="noopener noreferrer">repostal</a></h3>
+          <div class="package-install">pip install repostal</div>
+          <p class="package-desc">Parses addresses into labelled parts in many languages and scripts, on CPU with ONNX Runtime and no torch.</p>
+          <div class="package-links">
+            <a href="https://pypi.org/project/repostal/" target="_blank" rel="noopener noreferrer">PyPI</a><a href="https://brightertiger.github.io/repostal/" target="_blank" rel="noopener noreferrer">docs</a><a href="https://huggingface.co/brightertiger/repostal-small" target="_blank" rel="noopener noreferrer">model</a>
+          </div>
+        </article>
+
+        <article class="package">
+          <h3 class="package-name"><a href="https://github.com/brightertiger/thereabouts" target="_blank" rel="noopener noreferrer">thereabouts</a> <span class="stars">1 star</span></h3>
+          <div class="package-install">pip install thereabouts</div>
+          <p class="package-desc">Offline geographic context from a coordinate, town, postal code, airport code, phone number, IP or plate, with no API key.</p>
+          <div class="package-links">
+            <a href="https://pypi.org/project/thereabouts/" target="_blank" rel="noopener noreferrer">PyPI</a><a href="https://brightertiger.github.io/thereabouts/" target="_blank" rel="noopener noreferrer">docs</a>
           </div>
         </article>
       </div>
